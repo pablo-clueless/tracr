@@ -17,7 +17,7 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "typecheck": "tsc -b"
   }
 }
