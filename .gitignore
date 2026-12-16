@@ -8,7 +8,4 @@ target/
 *.pdf
 .DS_Store
 HANDOFF.md
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
+.env
