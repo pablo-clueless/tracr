@@ -21,7 +21,7 @@
     "src"
   ],
   "scripts": {
-    "build": "node initiate && tsc -b",
+    "build": "tsc -b",
     "typecheck": "tsc -b"
   },
   "dependencies": {
