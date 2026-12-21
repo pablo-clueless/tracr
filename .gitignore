@@ -8,4 +8,4 @@ target/
 *.pdf
 .DS_Store
 HANDOFF.md
-config.bat
+.env
